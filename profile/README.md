@@ -20,6 +20,7 @@ Deskfleet is available in public beta.
 - **Official MCP server:** [deskfleet-mcp](https://github.com/deskfleet/deskfleet-mcp) — exact-commit and unbound coding-bot Calls from any MCP client.
 - **Hosted remote MCP:** `https://mcp.deskfleet.dev/mcp` (OAuth 2.1, zero install), or local stdio via `uvx deskfleet-mcp`.
 - **Guide:** [MCP multi-agent orchestration](https://deskfleet.dev/mcp-multi-agent-orchestration).
+- **Dify plugin:** [deskfleet-dify-plugin](https://github.com/deskfleet/deskfleet-dify-plugin) — run Deskfleet Calls from Dify workflows.
 
 ## Connector downloads
 
