@@ -15,6 +15,12 @@ Deskfleet is available in public beta.
 
 - **Support:** [support@deskfleet.dev](mailto:support@deskfleet.dev)
 
+## MCP & integrations
+
+- **Official MCP server:** [deskfleet-mcp](https://github.com/deskfleet/deskfleet-mcp) — exact-commit and unbound coding-bot Calls from any MCP client.
+- **Hosted remote MCP:** `https://mcp.deskfleet.dev/mcp` (OAuth 2.1, zero install), or local stdio via `uvx deskfleet-mcp`.
+- **Guide:** [MCP multi-agent orchestration](https://deskfleet.dev/mcp-multi-agent-orchestration).
+
 ## Connector downloads
 
 - [Windows Connector](https://app.deskfleet.dev/downloads/deskbot-worker-windows.zip)
